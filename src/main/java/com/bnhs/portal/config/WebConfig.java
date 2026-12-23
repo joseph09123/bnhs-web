@@ -1,0 +1,3 @@
+package com.bnhs.portal.config;
+import org.springframework.beans.factory.annotation.Value;import org.springframework.context.annotation.Configuration;import org.springframework.web.servlet.config.annotation.*;import java.nio.file.Paths;
+@Configuration public class WebConfig implements WebMvcConfigurer {private final String dir;public WebConfig(@Value("${bnhs.upload-dir:./data/uploads}") String d){dir=d;}@Override public void addResourceHandlers(ResourceHandlerRegistry registry){String location=Paths.get(dir).toAbsolutePath().normalize().toUri().toString();registry.addResourceHandler("/uploads/**").addResourceLocations(location);}}

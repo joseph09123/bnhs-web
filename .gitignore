@@ -1,0 +1,19 @@
+/target/
+/data/
+/.idea/
+/.vscode/
+*.iml
+.env
+*.log
+
+# Uploaded files and private documents
+/uploads/
+/private-documents/
+/data/
+*.pdf
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example

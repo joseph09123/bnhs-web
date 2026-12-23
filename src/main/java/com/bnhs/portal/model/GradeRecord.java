@@ -1,0 +1,4 @@
+package com.bnhs.portal.model;
+import jakarta.persistence.*; import java.time.LocalDateTime;
+@Entity @Table(name="grade_records", uniqueConstraints=@UniqueConstraint(columnNames={"student_id","subject_id","school_year_id","grading_period"}))
+public class GradeRecord { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) public Long id; @Column(name="student_id") public Long studentId; @Column(name="subject_id") public Long subjectId; @Column(name="school_year_id") public Long schoolYearId; @Column(name="grading_period",length=40) public String gradingPeriod; public Double gradeValue; @Enumerated(EnumType.STRING) public Status status=Status.DRAFT; public Long encodedBy; public Long reviewedBy; public LocalDateTime updatedAt=LocalDateTime.now(); public enum Status { DRAFT, SUBMITTED, APPROVED, RELEASED, RETURNED } }
