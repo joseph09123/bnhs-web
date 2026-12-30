@@ -11,3 +11,107 @@
 .event-list{display:grid;gap:10px}.event-row{display:flex;gap:20px;align-items:center;padding:18px 20px;border:1px solid var(--line);background:#fff}.event-date{min-width:68px;text-align:center;background:var(--green3);padding:9px;border-radius:4px;color:var(--green)}.event-date strong{display:block;font-size:24px;line-height:1.1}.event-date span{font-size:10px}.event-row h3{margin:0;color:var(--green);font-family:'Playfair Display',Georgia,serif;font-size:20px}.event-row p{margin:3px 0;color:var(--muted);font-size:12px}.event-row small{font-size:10px;color:#859189}
 .contact-card{background:var(--soft);border:1px solid var(--line);padding:20px 24px;margin:28px 0}.contact-card h2{margin-top:0}.contact-card p{margin:4px 0}.contact-card a{color:var(--green);font-weight:700;font-size:13px}
 .page-hero{background:linear-gradient(115deg,#103a2b 0%,#1c6046 100%)}
+
+/* =====================================
+   CAMPUS LOCATIONS
+===================================== */
+
+.campuses-section {
+    padding: 85px 0;
+    background: #f5f7fa;
+}
+
+.campuses-section .section-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 42px;
+}
+
+.campuses-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.campus-card {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.campus-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.10);
+}
+
+.campus-map {
+    width: 100%;
+    height: 300px;
+    background: #e5e7eb;
+}
+
+.campus-map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.campus-info {
+    padding: 27px;
+}
+
+.campus-number {
+    display: inline-block;
+    color: #9b7938;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.campus-info h3 {
+    margin: 12px 0 9px;
+    color: #172b46;
+    font-size: 22px;
+}
+
+.campus-info p {
+    margin-bottom: 20px;
+    color: #687386;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.campus-info a {
+    display: inline-block;
+    color: #9b7938;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.campus-info a:hover {
+    color: #172b46;
+}
+
+@media (max-width: 768px) {
+    .campuses-section {
+        padding: 60px 0;
+    }
+
+    .campuses-container {
+        grid-template-columns: 1fr;
+    }
+
+    .campus-map {
+        height: 260px;
+    }
+
+    .campus-info {
+        padding: 22px;
+    }
+}
